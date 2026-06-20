@@ -5,6 +5,7 @@ FEATURES = [
     "cadastro",
     "validacao-email",
     "listar-usuarios",
+    "contagem",
 ]
 
 usuarios = {}
@@ -27,3 +28,8 @@ def validar_email(email):
 def listar():
     """Retorna todos os usuários cadastrados."""
     return list(usuarios.values())
+
+
+def total():
+    """Retorna a quantidade de usuários cadastrados."""
+    return len(usuarios)
