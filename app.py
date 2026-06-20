@@ -4,6 +4,7 @@
 FEATURES = [
     "cadastro",
     "validacao-email",
+    "listar-usuarios",
 ]
 
 usuarios = {}
@@ -21,3 +22,8 @@ def cadastrar(nome, email):
 def validar_email(email):
     """Valida o formato básico do email."""
     return "@" in email and "." in email.split("@")[-1]
+
+
+def listar():
+    """Retorna todos os usuários cadastrados."""
+    return list(usuarios.values())
